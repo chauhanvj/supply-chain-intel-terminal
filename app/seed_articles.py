@@ -108,7 +108,7 @@ The total addressable opportunity is not merely the raw steel itself, but the **
         "market_size_tam_usd_bn": 9.5,
         "market_size_india_inr_cr": 12500.0,
         "tam_cagr_pct": 8.4,
-        "lead_time_current_weeks": 54,
+        "lead_time_current_weeks": 68,
         "key_companies_global": ["VSMPO-Avisma", "TIMET", "ATI (Allegheny Technologies)", "Howmet Aerospace", "Safran", "Rolls-Royce"],
         "key_companies_indian": [
             {"name": "PTC Industries", "ticker": "PTCIL", "action": "Investing ₹1,000+ Cr in Lucknow Defense Corridor, installing 6,500 MT VAR/EBCHM titanium melt furnaces and landing Safran LEAP contracts"},
